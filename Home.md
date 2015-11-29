@@ -1,4 +1,4 @@
-# SpeechController for 
+# SpeechController for the [Velleman KSR10](http://www.velleman.eu/products/view/?country=nl&lang=nl&id=375310)
 ----
 ## How to setup:
 1. Download the [KSR10 USB Python controller Library](http://sourceforge.net/projects/ksr10usbpython/) and install it's dependencies.
