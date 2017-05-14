@@ -1,6 +1,6 @@
 # Controlls
 ----
-**Up* - Makes the "elbow" go up.
+**Up** - Makes the "elbow" go up.
 
 **Down** - Makes the "elbow" go down.
 
